@@ -1,8 +1,8 @@
 ---
 // src/pages/sign.astro
-// Open-hours display for the old iPad. Deliberately has no layout, no Tailwind and no bundled JS:
-//no Tailwind classes; preflight still applies
-// the style and scripts are is:inline so Astro leaves them as written (old Safari cannot run module scripts).
+// Open-hours display for the old iPad. Deliberately has no layout, no Tailwind classes and no bundled JS
+// (Tailwind's base reset still applies). The style and scripts are is:inline so Astro leaves them as written
+// (old Safari cannot run module scripts).
 import * as H from '../data/hours';
 
 const { openingHours, formatTime } = H;
@@ -110,8 +110,8 @@ const data = JSON.stringify({ weekly, exceptions });
     }
     function span(x) { return x ? hm(x.opens) + ' \u2013 ' + hm(x.closes) : 'Closed'; }
 
-        var RAW = document.getElementById('sign-data').textContent;
-    var lastSync = new Date();
+      var RAW = document.getElementById('sign-data').textContent;
+      var lastSync = new Date();
 
     function render() {
       var now = new Date();
