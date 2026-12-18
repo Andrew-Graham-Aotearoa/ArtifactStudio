@@ -6,9 +6,9 @@ export const openingHours: DayHours[] = [
   { day: 'Monday', opens: '10:00', closes: '16:00' },
   { day: 'Tuesday', opens: '10:00', closes: '16:00' },
   { day: 'Wednesday',opens: '10:00', closes: '16:00'},
-  { day: 'Thursday', opens: '10:00', closes: '16:00' },
-  { day: 'Friday', opens: '10:00', closes: '16:00' },
-  { day: 'Saturday', opens: '10:00', closes: '14:00' },
+  { day: 'Thursday', opens: '10:00', closes: '14:00' },
+  { day: 'Friday'},
+  { day: 'Saturday'},
   { day: 'Sunday'},
 ];
 
@@ -22,6 +22,6 @@ export function formatTime(t: string): string {
 
 // One-off changes for the sign, by date. {} means closed.
 export const exceptions: Record<string, { opens?: string; closes?: string }> = {
-   '2026-11-17': {},
+   '2026-12-25': {},
   // '2026-12-24': { opens: '10:00', closes: '12:00' },
 };
